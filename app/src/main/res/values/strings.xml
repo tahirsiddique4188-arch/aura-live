@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Aura Live</string>
+    <string name="tagline_live_voice">Gemini Live Voice &amp; Brain</string>
+    <string name="status_idle">Tap the orb to start talking</string>
+    <string name="status_connecting">Connecting to Gemini Live…</string>
+    <string name="status_listening">Listening live — speak naturally</string>
+    <string name="status_muted">Microphone paused — tap to unmute</string>
+    <string name="status_thinking">Gemini Brain is thinking…</string>
+    <string name="permission_mic_title">Microphone access needed</string>
+    <string name="permission_mic_body">Aura Live uses your microphone for real-time two-way voice conversations with Gemini Live.</string>
+    <string name="permission_grant_mic">Allow Microphone</string>
+    <string name="action_start_live">Start Live</string>
+    <string name="action_end_live">End Call</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="action_send">Send</string>
+    <string name="hint_ask_anything">Type a message or inject context…</string>
+    <string name="tab_live">Live</string>
+    <string name="tab_chat">Brain</string>
+    <string name="tab_tools">Workspace</string>
+    <string name="tab_voices">Voice</string>
+</resources>
